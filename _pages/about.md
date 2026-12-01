@@ -48,7 +48,7 @@ My research primarily focuses on solving practical problems or understanding the
 **M.S. in Statistics and Data Science, Yonsei University (Present)**
 - [ML lab](https://ml.yonsei.ac.kr/), Advisor: Prof. [Kibok Lee](https://ml.yonsei.ac.kr/professor)
 
-**B.S. in Mathematics and Computer Science, Yonsei University (Mar. 2020 – Feb. 2026)**
+**B.S. in Mathematics & B.E. in Computer Science, Yonsei University (Mar. 2020 – Feb. 2026)**
 
 - _Magna Cum Laude_
 - Military Service: Jan. 2021 – Jul. 2022
